@@ -14,8 +14,8 @@
 
 ## 2. Em Andamento (Foco Imediato)
 
-### Curso: Python: Avance na Orientação a Objetos e consuma API (0%)
-- [ ] **Aula 01 — Herança (`ItemCardapio`)**
+### Curso: Python: Avance na Orientação a Objetos e consuma API (20%)
+- [x] **Aula 01 — Herança (`ItemCardapio`)**
 - [ ] **Aula 02 — Polimorfismo e método abstrato (`abc`)**
 - [ ] **Aula 03 — Ambientes virtuais (`venv` e `requirements.txt`)**
 - [ ] **Aula 04 — Requisições HTTP (`requests`), JSON e arquivos**
