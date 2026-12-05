@@ -6,4 +6,7 @@ class Bebida(ItemCardapio):
         self.tamanho = tamanho
 
     def __str__(self):
-        return self._nome
+        return f"{self._nome} | {self._preco:.2f} | {self.tamanho}"
+
+    def aplicar_desconto(self):
+        self._preco -= (self._preco * 0.08)
