@@ -1,0 +1,15 @@
+Desafio: conceitos de banco de dados relacional e não relacional
+
+Você foi contratado para desenvolver 2 sistemas:
+
+Um sistema bancário que exige registros altamente estruturados, consistência de dados e relações complexas entre contas, clientes e transações.
+
+Um aplicativo de rede social que precisa armazenar dados de usuários, postagens com formatos variados e comentários dinâmicos.
+
+Questão:
+Qual tipo de banco de dados (relacional ou não relacional) você escolheria para cada caso? Justifique sua escolha com base nas características de cada abordagem.
+
+Minha resposta:
+- Para o sistema bancário, eu escolheria o banco de dados relacional, porque quando falamos sobre dados bancários, sobre transferências e tudo relacionado a isso, precisamos falar sobre um sistema com uma estrutura rígida, com todos registros seguindo o mesmo padrão, precisamos falar também sobre os relacionamentos(pk e fk), onde eles precisam ser fortes, ou seja, tudo é amarrado entre tabelas
+
+- para o aplicativo, eu escolheria o não relacional, já que ele é mais flexível, onde um post pode ter texto, foto, vídeo, localização, ou seja, ele não precisa de uma estrutura fixa. Fora também a agilidade e escala. 

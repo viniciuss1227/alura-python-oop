@@ -1,0 +1,22 @@
+Desafio: conceitos sobre chaves primárias e estrangeiras
+
+Você foi convidado para dar uma consultoria referente a bancos de dados. Considere um banco de dados relacional com as seguintes tabelas:
+
+1. alunos(id, nome)
+
+2. disciplinas(id, nome)
+
+3. matriculas(aluno_id, disciplina_id)
+
+Questões:
+Qual é a chave primária de cada tabela?
+
+Quais campos funcionam como chaves estrangeiras e o que isso significa?
+
+Se quiser saber mais sobre como realizar essa atividade, clique na opinião da pessoa instrutora
+
+Minha resposta:
+
+1. As três tabelas tem uma PK, sendo a 3ª uma PK composta, formada por aluno_id e disciplina_id e sendo PKs das duas primeiras tabelas também.
+
+2. Os campos que funcionam como uma chave estrangeiras seriam o aluno_id e disciplina_id, que no caso ela aponta para a PK, conectando tabelas e mantendo a integridade referencial, ou seja, fazendo com que não dê para cadastrar uma matricula usando aluno_id e disciplina_id que não estejam em outra tabela.
