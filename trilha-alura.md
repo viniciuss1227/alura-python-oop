@@ -16,12 +16,12 @@
 
 ## 2. Em Andamento (Foco Imediato)
 
-### Curso: Python: Persistência de dados com arquivos, bancos de dados e APIs REST (57%)
+### Curso: Python: Persistência de dados com arquivos, bancos de dados e APIs REST (71%)
 - [x] **Aula 01 — Listas, Tuplas e Dicionários**
 - [x] **Aula 02 — Gravação e Manipulação de arquivos (TXT, CSV, JSON)**
 - [x] **Aula 03 — Banco de dados (Relacionais vs. Não relacionais)**
 - [x] **Aula 04 — Manipulação de Dados com SQL em SQLite**
-- [ ] **Aula 05 — Integração do Python com SQLite**
+- [x] **Aula 05 — Integração do Python com SQLite**
 - [ ] **Aula 06 — Persistência com PostgreSQL e FastAPI**
 - [ ] **Aula 07 — Modelagem e Persistência (CRUD REST completo)**
 
