@@ -85,5 +85,5 @@ def listar_matriculas():
     )
     matriculas = cursor.fetchall()
     for matricula in matriculas:
-        print(matricula)
+        print(matricula)   
     conn.close()
